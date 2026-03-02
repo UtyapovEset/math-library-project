@@ -16,7 +16,7 @@ namespace MathLibrary
 
         public static double Divide(double a, double b)
         {
-            if (b == 0) throw new DivideByZeroException("Делитель не может быть равен нулю.");
+            if (b == 0) throw new DivideByZeroException("Делитель не может быть равен нулю."); 
             return a / b;
         }
 
@@ -34,43 +34,21 @@ namespace MathLibrary
 
         public static long Factorial(int n)
         {
-            if (n < 0)
-                throw new ArgumentException("Число должно быть неотрицательным.");
-
-            checked
-            {
-                long result = 1;
-
-                for (int i = 1; i <= n; i++)
-                {
-                    result *= i;
-                }
-
-                return result;
-            }
+            if (n < 0) throw new ArgumentException("Число должно быть неотрицательным.");
+            long result = 1;
+            for (int i = 1; i <= n; i++) result *= i;
+            return result;
         }
 
-        public static bool SolveQuadratic( double a, double b, double c, out double? x1, out double? x2)
+        public static bool SolveQuadratic(double a, double b, double c, out double? x1, out double? x2)
         {
-            x1 = null;
-            x2 = null;
+            double d = b * b - 4 * a * c;
+            x1 = x2 = null;
+            if (d < 0) return false;
 
-            if (a == 0)
-                throw new ArgumentException("Коэффициент 'a' не может быть равен 0.");
-
-            double discriminant = b * b - 4 * a * c;
-
-            if (discriminant < 0)
-                return false;
-
-            double sqrtD = Math.Sqrt(discriminant);
-            double denominator = 2 * a;
-
-            x1 = (-b + sqrtD) / denominator;
-            x2 = (-b - sqrtD) / denominator;
-
+            x1 = (-b + Math.Sqrt(d)) / (2 * a);
+            x2 = (-b - Math.Sqrt(d)) / (2 * a);
             return true;
         }
-
     }
 }
