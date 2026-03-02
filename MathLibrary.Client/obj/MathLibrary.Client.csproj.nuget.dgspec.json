@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Есет\\Desktop\\документы\\C#\\MathLibrary.Client\\MathLibrary.Client.csproj": {}
+    "C:\\Users\\Есет\\Desktop\\MathLibraryProject\\MathLibrary.Client\\MathLibrary.Client.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Есет\\Desktop\\документы\\C#\\MathLibrary.Client\\MathLibrary.Client.csproj": {
+    "C:\\Users\\Есет\\Desktop\\MathLibraryProject\\MathLibrary.Client\\MathLibrary.Client.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Есет\\Desktop\\документы\\C#\\MathLibrary.Client\\MathLibrary.Client.csproj",
+        "projectUniqueName": "C:\\Users\\Есет\\Desktop\\MathLibraryProject\\MathLibrary.Client\\MathLibrary.Client.csproj",
         "projectName": "MathLibrary.Client",
-        "projectPath": "C:\\Users\\Есет\\Desktop\\документы\\C#\\MathLibrary.Client\\MathLibrary.Client.csproj",
+        "projectPath": "C:\\Users\\Есет\\Desktop\\MathLibraryProject\\MathLibrary.Client\\MathLibrary.Client.csproj",
         "packagesPath": "C:\\Users\\Есет\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Есет\\Desktop\\документы\\C#\\MathLibrary.Client\\obj\\",
+        "outputPath": "C:\\Users\\Есет\\Desktop\\MathLibraryProject\\MathLibrary.Client\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,8 +33,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\Есет\\Desktop\\документы\\C#\\MathLibrary\\MathLibrary.csproj": {
-                "projectPath": "C:\\Users\\Есет\\Desktop\\документы\\C#\\MathLibrary\\MathLibrary.csproj"
+              "C:\\Users\\Есет\\Desktop\\MathLibraryProject\\MathLibrary\\MathLibrary.csproj": {
+                "projectPath": "C:\\Users\\Есет\\Desktop\\MathLibraryProject\\MathLibrary\\MathLibrary.csproj"
               }
             }
           }
@@ -74,11 +74,11 @@
         }
       }
     },
-    "C:\\Users\\Есет\\Desktop\\документы\\C#\\MathLibrary\\MathLibrary.csproj": {
+    "C:\\Users\\Есет\\Desktop\\MathLibraryProject\\MathLibrary\\MathLibrary.csproj": {
       "restore": {
-        "projectUniqueName": "C:\\Users\\Есет\\Desktop\\документы\\C#\\MathLibrary\\MathLibrary.csproj",
+        "projectUniqueName": "C:\\Users\\Есет\\Desktop\\MathLibraryProject\\MathLibrary\\MathLibrary.csproj",
         "projectName": "MathLibrary",
-        "projectPath": "C:\\Users\\Есет\\Desktop\\документы\\C#\\MathLibrary\\MathLibrary.csproj",
+        "projectPath": "C:\\Users\\Есет\\Desktop\\MathLibraryProject\\MathLibrary\\MathLibrary.csproj",
         "UsingMicrosoftNETSdk": false,
         "frameworks": {
           "net48": {
