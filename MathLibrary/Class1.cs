@@ -32,11 +32,20 @@ namespace MathLibrary
 
         public static double Power(double number, double power) => Math.Pow(number, power);
 
+        private static Dictionary<int, long> factorialCache = new Dictionary<int, long>();
+
         public static long Factorial(int n)
         {
-            if (n < 0) throw new ArgumentException("Число должно быть неотрицательным.");
+            if (n < 0)
+                throw new ArgumentException("Факториал отрицательного числа не определен");
+
+            if (factorialCache.ContainsKey(n))
+                return factorialCache[n];
+
             long result = 1;
             for (int i = 1; i <= n; i++) result *= i;
+
+            factorialCache[n] = result;
             return result;
         }
 
