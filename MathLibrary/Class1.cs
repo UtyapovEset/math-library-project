@@ -50,5 +50,24 @@ namespace MathLibrary
             x2 = (-b - Math.Sqrt(d)) / (2 * a);
             return true;
         }
+
+        public static double CircleArea(double radius)
+        {
+            if (radius < 0)
+                throw new ArgumentException("Радиус не может быть отрицательным");
+            return Math.PI * radius * radius;
+        }
+
+        public static double CelsiusToFahrenheit(double celsius)
+        {
+            return celsius * 9 / 5 + 32;
+        }
+
+        public static double Hypotenuse(double a, double b)
+        {
+            if (a < 0 || b < 0)
+                throw new ArgumentException("Катеты не могут быть отрицательными");
+            return Math.Sqrt(a * a + b * b);
+        }
     }
 }
